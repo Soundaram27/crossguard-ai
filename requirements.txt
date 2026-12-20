@@ -1,4 +1,4 @@
+streamlit
 ultralytics
-opencv-python
-matplotlib
+opencv-python-headless
 numpy
